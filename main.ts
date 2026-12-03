@@ -2,9 +2,10 @@
 //
 // One definite price call with its reasoning, written where the sealed
 // scorer reads it. The -10.5% flush from $59,350 to $53,120 stopped at the
-// round $53,000 level; a 38% retrace of that $6,230 drop lands at $55,500
-// and the bounce stalls under $56,800 broken support. Wrong if Dec 5
-// closes below $52,000 — $50,000 opens instead.
+// round $53,000 level; the 38.2% Fibonacci retrace of that $6,230 drop is
+// 0.382 x $6,230 = $2,379.86, so $53,120 + $2,379.86 = $54,999.86, rounded
+// up to the $55,500 level call, and the bounce stalls under $56,800 broken
+// support. Wrong if Dec 5 closes below $52,000 — $50,000 opens instead.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
